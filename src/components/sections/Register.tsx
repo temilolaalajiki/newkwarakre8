@@ -6,7 +6,7 @@ import { useQueryClient } from "@tanstack/react-query";
 import { motion } from "framer-motion";
 import { z } from "zod";
 import { CheckCircle2, Loader2 } from "lucide-react";
-import { CLASS_NAMES, AGE_RANGES } from "@/lib/event";
+import { EVENT, CLASS_NAMES, AGE_RANGES } from "@/lib/event";
 import { submitRegistration } from "@/lib/registration.functions";
 import { RegistrationModal, type RegistrationResult } from "@/components/RegistrationModal";
 import { useRegistrationStatus } from "@/hooks/use-registration-status";
@@ -77,7 +77,7 @@ export function Register() {
             {isClosed ? (
               <>Registration <span className="text-gradient-gold">Closed!</span></>
             ) : (
-              <>Claim your spot at <span className="text-gradient-gold">Kwara Kre8ives 2.0</span></>
+              <>Claim your spot at <span className="text-gradient-gold">{EVENT.name}</span></>
             )}
           </h2>
           {!isClosed && (
@@ -99,7 +99,7 @@ export function Register() {
               <CheckCircle2 className="h-8 w-8" />
             </div>
             <p className="text-lg text-foreground sm:text-xl">
-              We have successfully reached our target of <span className="font-semibold text-gradient-gold">2,000 participants</span> for Kwara Kre8ives 2.0.
+              We have successfully reached our target of <span className="font-semibold text-gradient-gold">2,000 participants</span> for {EVENT.name}.
             </p>
             <p className="mt-3 text-base font-medium text-foreground/90">
               Registration is now closed.

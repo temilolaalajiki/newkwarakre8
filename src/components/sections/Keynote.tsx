@@ -1,7 +1,7 @@
 import { motion } from "framer-motion";
 import { useEffect, useRef, useState } from "react";
-import keyNoteVideo from "@/assets/videos/ministerkeynote.mp4";
-
+import videoAsset from "@/assets/minister-keynote.mp4.asset.json";
+import { EVENT } from "@/lib/event";
 
 export function Keynote() {
   const containerRef = useRef<HTMLDivElement>(null);
@@ -54,16 +54,17 @@ export function Keynote() {
             <div className="relative overflow-hidden rounded-3xl glass shadow-gold">
               <div className="aspect-video w-full bg-muted">
                 {inView && (
-              
-<video
-  src="https://kwarakre8.netlify.app/video/ministerkeynote.mp4"
-  controls
-  autoPlay
-  muted
-  loop
-  playsInline
-  className="h-full w-full object-cover"
-/>
+                  <video
+                    ref={videoRef}
+                    src={videoAsset.url}
+                    controls
+                    autoPlay
+                    muted
+                    loop
+                    preload="metadata"
+                    playsInline
+                    className="h-full w-full object-cover"
+                  />
                 )}
               </div>
             </div>
@@ -87,7 +88,7 @@ export function Keynote() {
             <div className="space-y-4 text-base leading-relaxed text-muted-foreground">
               <p>
                 We are honoured to welcome{" "}
-                <span className="text-foreground">Hannatu Musa Musawa</span>, Honourable Minister of Art, Culture, Tourism and Creative Economy, as a keynote speaker at Kwara Kre8ives 2.0.
+                <span className="text-foreground">Hannatu Musa Musawa</span>, Honourable Minister of Art, Culture, Tourism and Creative Economy, as a keynote speaker at {EVENT.name}.
               </p>
               <p>
                 Her leadership and commitment to advancing Nigeria's creative economy continue to inspire and create opportunities for young creators, innovators, and entrepreneurs across the country. Her participation reflects the shared vision of empowering creative talents through innovation, skills development, collaboration, and access to opportunities within the creative industry.

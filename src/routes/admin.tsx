@@ -35,7 +35,6 @@ function AdminPage() {
   const refresh = async () => {
     if (!password) return;
     const res = await fetchDashboard({ data: { password } });
-    console.log("ADMIN RESPONSE:", res);
     if (res.ok) setData({ registrations: res.registrations, capacity: res.capacity });
   };
 
@@ -47,11 +46,8 @@ function AdminPage() {
       const res = await fetchDashboard({ data: { password } });
       if (!res.ok) setError(res.error);
       else setData({ registrations: res.registrations, capacity: res.capacity });
-    // } catch {
-      // setError("Something went wrong");
-     } catch (err: any) {
-  console.error(err);
-  setError(err?.message || "Something went wrong");
+    } catch {
+      setError("Something went wrong");
     } finally {
       setLoading(false);
     }

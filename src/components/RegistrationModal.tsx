@@ -48,7 +48,7 @@ export function RegistrationModal({
                 Congratulations, {result.full_name.split(" ")[0]}!
               </DialogTitle>
               <DialogDescription className="mt-2 text-sm text-muted-foreground">
-                You have successfully registered for Kwara Kre8ives 2.0.
+                You have successfully registered for {EVENT.name}.
               </DialogDescription>
             </div>
 

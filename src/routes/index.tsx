@@ -9,6 +9,7 @@ import { About } from "@/components/sections/About";
 import { Classes } from "@/components/sections/Classes";
 import { Register } from "@/components/sections/Register";
 import { Footer } from "@/components/sections/Footer";
+import { EVENT } from "@/lib/event";
 
 // Below-the-fold sections — load lazily after first paint to keep the
 // initial JS/CSS payload small.
@@ -22,18 +23,20 @@ const Contact = lazy(() => import("@/components/sections/Contact").then(m => ({ 
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Kwara Kre8ives 2.0 — Empowering 2,000 Creatives" },
+      { title: `${EVENT.name} — Empowering 2,000 Creatives` },
       {
         name: "description",
         content:
-          "Join 2,000 creatives at Kwara Kre8ives 2.0 on 30th June 2026 in Ilorin. Free training in photography, videography, content creation, branding and more.",
+          `Join 2,000 creatives at ${EVENT.name} from ${EVENT.dateLabel} in Ilorin. Free training in photography, videography, content creation, branding and more.`,
       },
-      { property: "og:title", content: "Kwara Kre8ives 2.0 — National Creative Summit" },
+      { property: "og:title", content: `${EVENT.name} — National Creative Summit` },
       {
         property: "og:description",
         content:
-          "A premier creative summit empowering 2,000 young creatives across Nigeria. Reserve your free spot today.",
+          `A premier creative summit empowering 2,000 young creatives across Nigeria from ${EVENT.dateLabel}. Reserve your free spot today.`,
       },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary" },
     ],
   }),
   component: Index,

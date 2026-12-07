@@ -30,7 +30,7 @@ function RegistrationConfirmation({
   return (
     <Html>
       <Head />
-      <Preview>You're in — Kwara Kre8ives 2.0 registration confirmed</Preview>
+      <Preview>{`You're in — ${EVENT.name} registration confirmed`}</Preview>
       <Body
         style={{
           backgroundColor: '#ffffff',
@@ -51,7 +51,7 @@ function RegistrationConfirmation({
             }}
           >
             <Text style={{ margin: 0, color: '#1a1a1a', fontSize: '12px', letterSpacing: '3px', textTransform: 'uppercase' }}>
-              Kwara Kre8ives 2.0
+              {EVENT.name}
             </Text>
             <Heading style={{ margin: '8px 0 0', color: '#1a1a1a', fontSize: '24px' }}>
               You're in, {firstName}!

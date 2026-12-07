@@ -1,9 +1,10 @@
 import { motion } from "framer-motion";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
+import { EVENT } from "@/lib/event";
 
 const FAQS = [
   { q: "Who can register?", a: "Any creative or aspiring creative aged 13+ across Nigeria, with a focus on participants in Kwara State. No prior professional experience required." },
-  { q: "Is it free?", a: "Yes. Kwara Kre8ives 2.0 is completely free for all selected participants thanks to our partnership with the Federal Ministry of Art, Culture, Tourism & Creative Economy and the Kwara State Government." },
+  { q: "Is it free?", a: `Yes. ${EVENT.name} is completely free for all selected participants thanks to our partnership with the Federal Ministry of Art, Culture, Tourism & Creative Economy and the Kwara State Government.` },
   { q: "What should I bring?", a: "A valid ID, a notepad, and your smartphone or laptop if you have one. Equipment will be provided for hands-on sessions." },
   { q: "Will certificates be issued?", a: "Yes. Every participant who completes their class will receive an official certificate of participation." },
   { q: "How are participants selected?", a: "Registration is first-come, first-served. Your class batch (A, B, C…) is assigned automatically based on the order of your registration." },

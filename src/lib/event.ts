@@ -1,8 +1,8 @@
 export const EVENT = {
-  name: "Kwara Kre8ives 2.0",
+  name: "Kwara Kre8ives 3.0",
   tagline: "Empowering 2,000 Creatives for the Future",
-  dateISO: "2026-06-30T09:00:00+01:00",
-  dateLabel: "30th June, 2026",
+  dateISO: "2026-12-14T09:00:00+01:00",
+  dateLabel: "14th to 22nd of December, 2026",
   arrivalTime: "9:00 AM",
   venue: {
     name: "Ilorin Innovation Hub",

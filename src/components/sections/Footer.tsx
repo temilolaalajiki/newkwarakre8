@@ -40,7 +40,7 @@ export function Footer() {
         <div className="flex flex-col items-center justify-between gap-3 pb-8 text-xs text-muted-foreground sm:flex-row">
           <p>© {year} Kwara Kre8ives. All rights reserved.</p>
           <p className="text-center sm:text-right">
-            Kwara Kre8ives 2.0 — Empowering the Next Generation of Creatives
+            {EVENT.name} — Empowering the Next Generation of Creatives
           </p>
         </div>
       </div>

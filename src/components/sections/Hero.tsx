@@ -28,7 +28,7 @@ export function Hero() {
           className="mx-auto max-w-4xl text-center"
         >
           <div className="mx-auto mb-6 inline-flex items-center gap-2 rounded-full glass px-4 py-1.5 text-xs uppercase tracking-[0.25em] text-muted-foreground">
-            <span className="h-1.5 w-1.5 rounded-full bg-primary glow-pulse" /> Kwara Kre8ives 2.0
+            <span className="h-1.5 w-1.5 rounded-full bg-primary glow-pulse" /> {EVENT.name}
           </div>
           <h1 className="font-display text-4xl leading-[1.05] text-foreground sm:text-6xl md:text-7xl">
             Kwara's Biggest <span className="text-gradient-gold animate-gradient">Creative Empowerment</span> Workshop
